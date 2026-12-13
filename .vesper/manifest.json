@@ -1,0 +1,6 @@
+{
+  "schema":"vesper-research-manifest/v1","project":"TriSphere","studio":"https://vesper.cicada71.net/","source_repository":"enuminous/trisphere",
+  "scenes":[
+    {"id":"oscillator-phase-portrait","title":"TriSphere Oscillator Phase Portrait","playbook":"oscillator-phase-portrait.hes","inputs":["../CLAIMS.md","../claims.json"],"status":"SIMULATED","purpose":"Illustrative phase-space structure; values must be replaced with a frozen simulation export before quantitative interpretation."}
+  ],"attribution":{"conceptual_origin":"A. Beth Jones / TGS:ATE","rule":"Do not imply that this visualization changes authorship or ownership."},"policy":{"preserve_source_status":true,"require_source_commit":true,"no_implicit_physical_validation":true}
+}
