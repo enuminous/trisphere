@@ -1,0 +1,12 @@
+# TriSphere oscillator — illustrative phase portrait only
+scene 1280x720 fps 30 duration 8
+background #07111f
+view x -4..4 y -3..3
+title "TRISPHERE OSCILLATOR" subtitle "Illustrative phase-space scene · SIMULATED status" from 0 to 3
+palette aurora #071022 #2f6fb2 #8be9d8 #ffd479
+param t from 0 to 1 over 0..8 ease inOut
+parametric 2*cos(u), 1.2*sin(u) u 0..tau
+plot 1.2*sin(x) color #7ad7ff width 2
+label "STATE SPACE" at -3.5 2.5
+label "TRAJECTORY SCHEMATIC" at -3.5 2.0
+caption "Schematic only. Not generated from the frozen TriSphere numerical run; do not cite as a result." from 0 to 8
