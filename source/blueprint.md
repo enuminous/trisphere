@@ -73,7 +73,7 @@ flow passes through, out and back.
 
 The flow, in four steps:
 
-STEP 1 — OUT (the exhale) — the Northern Hemisphere: conscious creation
+STEP 1 — OUT (the inhale) — the Northern Hemisphere: conscious creation
   Flow moves out from the CRP through the layers toward the shell, shaped by
   each layer it passes through.
 
@@ -81,7 +81,7 @@ STEP 2 — THE TURN (containment)
   At the shell the radial velocity is zero — the flow cannot cross. It turns
   around inside Layer 11 and flows around the boundary.
 
-STEP 3 — RETURN (the inhale) — the Southern Hemisphere: unconscious generation
+STEP 3 — RETURN (the exhale) — the Southern Hemisphere: unconscious generation
   The flow comes back through the lattice — the web woven by the hourglass
   and the toroidal field working together — to the CRP.
 
@@ -2378,3 +2378,12 @@ Status: Interpretive.
 Plain-text version of the 13-layer tri-sphere equations page, for readers
 (and AIs) that cannot load the JavaScript page.
 ```
+
+---------------------------------------------------------------
+
+ROW 298 — DIRECTIONAL BREATH CONVENTION [Interpretive]
+Shell-ward movement from the CRP toward Layer 12 is inhale.
+CRP-ward return from the shell through the lattice toward Layer 0 is exhale.
+This destination-based naming supersedes the earlier Step 1 / Step 3 labels.
+Shape-state names remain distinct from movement directions. See the repository
+addendum ROW-298-DIRECTIONAL-BREATH-CONVENTION.md for provenance and limits.
