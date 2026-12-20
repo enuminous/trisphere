@@ -48,3 +48,7 @@ For continuous deployment from `main`, select **GitHub Actions** under **Setting
 The attached manuscript remains attributed to Beth / TGS:ATE / ORION. The proof, diagnostic models and claim mappings are an audit of that manuscript. Upstream project notices accompany their respective sources. A content digest establishes the bytes used in this run. GitHub Actions replayed the first edition. Independent physical data and external scientific review remain open. [First-edition verification](https://github.com/enuminous/trisphere/actions/runs/45494471009)
 
 [Run record](evidence/RUN.md) · [Original protocol](protocol/criteria.md) · [Numerical follow-up protocol](protocol/extension.md) · [Source manuscript](source/blueprint.md)
+
+
+## Row 298 — directional breath convention
+The Blueprint's flow labels are synchronized: shell-ward movement is **inhale**; CRP-ward return is **exhale**. The source files and [dated interpretation/provenance addendum](ROW-298-DIRECTIONAL-BREATH-CONVENTION.md) record the correction. This is interpretive architecture, not established physics.
